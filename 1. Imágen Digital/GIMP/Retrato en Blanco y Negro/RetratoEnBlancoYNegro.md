@@ -17,7 +17,7 @@ Así quedó mi imágen:
 
 
 <p align="center">
-<img src="https://github.com/Alexus8650/Cuaderno-Digital-de-Digitalizacion-26-27/blob/48e1c149fa84baebfd10a61a46e0011957f1c330/1.%20Im%C3%A1gen%20Digital/GIMP/Im%C3%A1genes/Ala%20mama%2C%20un%20poco%20raro%20no%3F.png" width="300" height="300" />
+<img src="https://github.com/Alexus8650/Cuaderno-Digital-de-Digitalizacion-26-27/blob/48e1c149fa84baebfd10a61a46e0011957f1c330/1.%20Im%C3%A1gen%20Digital/GIMP/Im%C3%A1genes/Ala%20mama%2C%20un%20poco%20raro%20no%3F.png" width="300" height="600" />
 </p>
 <p align="center">
 Modificada por mí (ARD)-Dominio Público-Original de Pixabay
