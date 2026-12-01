@@ -1,5 +1,5 @@
 # Puerta Robótica
-Este es un proyecto que hicimos en varias clases. Se trata de hacer un diseño para la puerta del aula de robótica al igual que lo tiene otra clase como es el aula del futuro.
+Este es un proyecto que hicimos en varias clases con el programa de Inkscape en mi caso. Se trata de hacer un diseño para la puerta del aula de robótica al igual que lo tiene otra clase como es el aula del futuro.
 
 Estas fueron las instrucciones por classroom:
 
