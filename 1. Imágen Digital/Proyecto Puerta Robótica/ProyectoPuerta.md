@@ -12,5 +12,5 @@ Además del diseño, se valorará:
 El profesor nos proporcionó una imágen del aula del futuro para que nos sirviese de guía.
 
 <p align="center">
-<img src="https://github.com/Alexus8650/Cuaderno-Digital-de-Digitalizacion-26-27/blob/be8165aec213b97fd27d7bf275fa81f0e4c8cc5f/1.%20Im%C3%A1gen%20Digital/Proyecto%20Puerta%20Rob%C3%B3tica/Imagenes/Captura%20de%20pantalla%202026-12-01%20184639.png" width="700" height="700" />
+<img src="https://github.com/Alexus8650/Cuaderno-Digital-de-Digitalizacion-26-27/blob/be8165aec213b97fd27d7bf275fa81f0e4c8cc5f/1.%20Im%C3%A1gen%20Digital/Proyecto%20Puerta%20Rob%C3%B3tica/Imagenes/Captura%20de%20pantalla%202026-12-01%20184639.png" width="350" height="700" />
 </p>
