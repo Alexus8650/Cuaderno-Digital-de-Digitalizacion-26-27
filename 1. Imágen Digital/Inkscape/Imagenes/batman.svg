@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="780"
+   height="380"
+   viewBox="0 0 780 380"
+   sodipodi:docname="batman.png"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="780"
+       height="380"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g1">
+    <path
+       style="display:inline;fill:#0000bc;fill-opacity:1;stroke:#000000;stroke-width:0"
+       d="m 247.48069,48.496558 c -56.34549,93.128112 54.92736,116.326932 86.51679,90.469392 21.08538,-57.708552 18.20933,-105.422444 18.20933,-105.422444 0,0 4.04084,-6.446888 21.80328,36.897856 35.04331,-0.365691 -0.79934,0.108277 35.22068,-0.239597 1.8775,-2.042502 -1.31384,-11.930114 20.36839,-37.786205 2.9937,45.783253 13.86153,103.54228 16.52947,103.91483 89.2573,52.37879 131.90641,-54.447709 87.45271,-87.692307 131.7434,33.168155 182.78229,81.299637 187.47141,153.310897 2.31723,84.8872 -74.86618,127.0621 -130.79247,138.92464 65.37864,-83.01282 -51.31199,-106.94903 -79.96638,-43.3716 -5.27438,-6.56257 -50.05379,-89.49338 -119.27188,53.53682 C 329.25843,212.49252 276.19524,285.80973 273.1055,296.14666 206.31374,216.69084 136.47057,290.74871 193.13913,340.53478 57.007408,317.80897 60.991304,197.8829 60.991304,197.8829 c 0,0 -0.452659,-107.317067 186.489386,-149.386342 z"
+       id="path1"
+       sodipodi:nodetypes="cccccccccccccccc"
+       inkscape:label="path1" />
+  </g>
+</svg>
