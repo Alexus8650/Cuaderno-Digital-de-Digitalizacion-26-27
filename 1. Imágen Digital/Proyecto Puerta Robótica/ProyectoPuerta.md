@@ -31,7 +31,7 @@ En el diseño se implementó el logo de la WRO (competición de robótica en la 
 El diseño final de la puerta fue este:
 
 <p align="center">
-<img src="https://github.com/Alexus8650/Cuaderno-Digital-de-Digitalizacion-26-27/blob/32728efcaa0e9eb1ae712c228c411331181db7c4/1.%20Im%C3%A1gen%20Digital/GIMP/Im%C3%A1genes/ZapaSinMod.png" width="700" height="700" />
+<img src="https://github.com/Alexus8650/Cuaderno-Digital-de-Digitalizacion-26-27/blob/4c107d33fe1f3c63e6c1c7e60af42b2c936f044f/1.%20Im%C3%A1gen%20Digital/Proyecto%20Puerta%20Rob%C3%B3tica/Imagenes/Captura%20de%20pantalla%202026-12-01%20223329.png" width="700" height="700" />
 </p>
 <p align="center">
 De Alejandro(ARD)-Dominio Público
