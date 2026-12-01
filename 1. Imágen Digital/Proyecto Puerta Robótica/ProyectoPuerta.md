@@ -24,3 +24,15 @@ Todas las imágenes usadas están aquí:
 | [Cerebro con conexiones](https://www.magnific.com/es/vector-gratis/ilustracion-concepto-vector-inteligencia-artificial-aislado-fondo-blanco_40227434.htm#fromView=keyword&page=1&position=11&uuid=e92fe494-0e6d-4925-ac97-c465986ac8bb&track=ais_hybrid&query=Cerebro+rob%C3%B3tico) | [Componentes electrónicos](https://thumbs.dreamstime.com/b/juego-de-iconos-chip-cpu-para-equipos-electr%C3%B3nicos-vector-ilustraci%C3%B3n-del-163843038.jpg) | [Engranajes](https://www.shutterstock.com/image-vector/collection-gear-wrench-icons-these-260nw-2694346157.jpg) |
 | [Icono de localización](https://www.shutterstock.com/image-vector/simplified-location-pin-icon-ideal-260nw-2506155561.jpg) | [Cerebro simple](https://img.magnific.com/vector-premium/vector-iconos-cerebro-humano_755719-1012.jpg?semt=ais_hybrid&w=740&q=80) | [Icono de "Play"](https://media.istockphoto.com/id/1492846300/es/vector/icono-s%C3%B3lido-del-reproductor-de-v%C3%ADdeo-el-dise%C3%B1o-es-adecuado-para-el-dise%C3%B1o-de-p%C3%A1ginas-web.jpg?s=612x612&w=0&k=20&c=nsSXdMQBLBfrx1U48hd8WfZdy9wHW71FROrMq5VuVXI=)
 
+
+## Resultado
+En el diseño se implementó el logo de la WRO (competición de robótica en la que lleva participando el centro muchos años), el logo de la Junta de Andalucía, el logo del I.E.S. Az-zait y otros objetos y simbolos clave de la robótica con el mismo diseño del ejemplo de la puerta del aula del futuro.
+
+El diseño final de la puerta fue este:
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Cuaderno-Digital-de-Digitalizacion-26-27/blob/32728efcaa0e9eb1ae712c228c411331181db7c4/1.%20Im%C3%A1gen%20Digital/GIMP/Im%C3%A1genes/ZapaSinMod.png" width="700" height="700" />
+</p>
+<p align="center">
+De Alejandro(ARD)-Dominio Público
+</p>
