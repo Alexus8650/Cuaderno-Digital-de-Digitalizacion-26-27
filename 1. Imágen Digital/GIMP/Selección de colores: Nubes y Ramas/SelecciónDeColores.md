@@ -3,6 +3,6 @@ En este trabajo tuvimos que usar la gherramienta de selección por color, esto t
 
 El objetivo era sacar el fondo del cielo de las ramas y poner de fondo las nuves:
 
-| Ramas | Nuves |
+| Nubes | Ramas |
 |----------|----------|
 | <img width="500" height="420" alt="download" src="https://github.com/Alexus8650/Cuaderno-Digital-de-Digitalizacion-26-27/blob/35c512080fda593d8f8cb9775bcb9e2726e635b7/1.%20Im%C3%A1gen%20Digital/GIMP/Im%C3%A1genes/nubes.jpg" /> | <img width="500" height="420" alt="download" src="https://github.com/Alexus8650/Cuaderno-Digital-de-Digitalizacion-26-27/blob/35c512080fda593d8f8cb9775bcb9e2726e635b7/1.%20Im%C3%A1gen%20Digital/GIMP/Im%C3%A1genes/ramas.jpg" />   |
