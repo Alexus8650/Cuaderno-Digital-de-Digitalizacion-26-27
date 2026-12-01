@@ -18,7 +18,8 @@ El profesor nos proporcionó una imágen del aula del futuro para que nos sirvie
 Estas dos aulas están en el mismo pasillo, entonces hice un diseño muy similar al de esta puerta, solo cambiando las cosas necesarias para hacerla de robótica exclusivamente. 
 
 Todas las imágenes usadas están aquí:
-
+| Enlaces del sitio de descarga de las imágenes| -- | -- |
+|---------|-------------|------------|
 | [Robot](https://iconscout.com/es/free-icon/free-robot-icon_7905886) | [Brazo robot](https://www.magnific.com/es/icono/brazo-robotico_8596384) | [Junta de Andalucía logo](https://www.juntadeandalucia.es/organismos/economiahaciendayfondoseuropeos/areas/fondos-europeos-andalucia/comunicacion/logos-manuales/periodos-2021-27/logos-21-27.html) |
 | [Cerebro con conexiones](https://www.magnific.com/es/vector-gratis/ilustracion-concepto-vector-inteligencia-artificial-aislado-fondo-blanco_40227434.htm#fromView=keyword&page=1&position=11&uuid=e92fe494-0e6d-4925-ac97-c465986ac8bb&track=ais_hybrid&query=Cerebro+rob%C3%B3tico) | [Componentes electrónicos](https://thumbs.dreamstime.com/b/juego-de-iconos-chip-cpu-para-equipos-electr%C3%B3nicos-vector-ilustraci%C3%B3n-del-163843038.jpg) | [Engranajes](https://www.shutterstock.com/image-vector/collection-gear-wrench-icons-these-260nw-2694346157.jpg) |
 | [Icono de localización](https://www.shutterstock.com/image-vector/simplified-location-pin-icon-ideal-260nw-2506155561.jpg) | [Cerebro simple](https://img.magnific.com/vector-premium/vector-iconos-cerebro-humano_755719-1012.jpg?semt=ais_hybrid&w=740&q=80) | [Icono de "Play"](https://media.istockphoto.com/id/1492846300/es/vector/icono-s%C3%B3lido-del-reproductor-de-v%C3%ADdeo-el-dise%C3%B1o-es-adecuado-para-el-dise%C3%B1o-de-p%C3%A1ginas-web.jpg?s=612x612&w=0&k=20&c=nsSXdMQBLBfrx1U48hd8WfZdy9wHW71FROrMq5VuVXI=)
