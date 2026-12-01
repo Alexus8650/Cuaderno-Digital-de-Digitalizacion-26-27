@@ -3,6 +3,11 @@ Esta tarea trata de hacer una silueta, en este caso es de una persona, pero se p
 
 Usamos la herramienta de varita mágica para realizar una selección de la persona, y después la coloreamos de negro con un pincel.
 
-Así quedó
+Así quedó:
 
-<img width="858" height="858" alt="Pazo silueta chabol" src="https://github.com/user-attachments/assets/27a77c40-110b-434b-be5a-bf1b0b4340b9" />
+<p align="center">
+<img src="https://github.com/Alexus8650/Cuaderno-Digital-de-Digitalizacion-26-27/blob/8562aecde212a222faed91e3d7d9a3a956cc7ae1/1.%20Im%C3%A1gen%20Digital/GIMP/Im%C3%A1genes/Pazo%20silueta%20chabol.png" width="500" height="500" />
+</p>
+<p align="center">
+Modificada por mí (ARD)-Dominio Público-Original de Pixabay
+</p>
