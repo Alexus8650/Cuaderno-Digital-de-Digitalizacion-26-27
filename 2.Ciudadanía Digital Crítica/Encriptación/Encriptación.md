@@ -23,5 +23,7 @@ Existen sistemas como el RSA o el ECC que funcionan así:
 Esto hace que los dos sepáis la contraseña y poder empezar a comunicaros como en el primer sistema. Esta página web ayuda al proceso: [BeeTools](https://0x0bee.com/es-ES/tools/rsa)
 
 
-## Trabajo
-Tuvimos que comunicaron con un compañero de clase con el primer y segundo sistema de encriptación. 
+## Trabajo y HASH
+Tuvimos que comunicaron con un compañero de clase con el primer y segundo sistema de encriptación. A parte, el profesor también nos explicó a como funcionaba la función HASH. Esta función lo utilizan los rúters, las páginas de registro, la firma de documentos digitales o las criptomonedas entre otros.
+
+Este sistema lo que hace es que encripta una cosa pero no hay manera de desencriptarlo, y encima de eso, un texto con un espacio de diferencia tiene un cifrado totalmente distinto de principio a fin. Esta página web ayudará a entenderlo: [Hashes](https://hashes.com/es/generate/hash)
